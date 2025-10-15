@@ -1,0 +1,63 @@
+/* Center the entire counter on the page */
+body {
+  background: linear-gradient(135deg, #fff7cc, #ffe082);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Main counter container */
+div {
+  background: #fffbea;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  padding: 40px 60px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+div:hover {
+  transform: scale(1.02);
+}
+
+/* Title styling */
+h1 {
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Counter number styling */
+h2 {
+  font-size: 4rem;
+  color: #ff9800;
+  margin-bottom: 30px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+h2:hover {
+  color: #f57c00;
+  transform: scale(1.1);
+}
+
+/* Reset button styling */
+button {
+  background: linear-gradient(45deg, #ffcc00, #ffb300);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #ffb300, #ff9800);
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.4);
+}
